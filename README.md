@@ -68,7 +68,6 @@ My work spans internal AI applications and shared infrastructure. I focus on how
 | Repository | Access |
 | --- | --- |
 | `megpatakota.com` | Private |
-| `erm-career-portfolio` | Private |
 | `monthly-money` | Private |
 | `tremoli-assure` | Private |
 | `money_tracker` | Private |
