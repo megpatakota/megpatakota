@@ -31,7 +31,7 @@ My work spans internal AI applications and shared infrastructure. I focus on how
 
 ### Applied AI
 
-<details>
+<details open>
 <summary>Compare legal documents and send an agent to do research</summary>
 
 - [**Legal document comparison**](https://github.com/megpatakota/ai_doc_comparison_legal) · How can AI help compare two similar legal documents?
@@ -41,7 +41,7 @@ My work spans internal AI applications and shared infrastructure. I focus on how
 
 ### Climate and research data
 
-<details>
+<details open>
 <summary>Trace court cases, classify patents, and explore air quality</summary>
 
 - [**Climate litigation knowledge graph**](https://github.com/megpatakota/knowledge-graph-climate-cases) · What connections emerge when you map climate litigation as a graph?
@@ -53,7 +53,7 @@ My work spans internal AI applications and shared infrastructure. I focus on how
 
 ### Analytics engineering
 
-<details>
+<details open>
 <summary>Follow data through a pipeline and investigate slow queries</summary>
 
 - [**Analytics pipeline**](https://github.com/megpatakota/analytics_pipeline_production_grade) · What goes into an analytics pipeline designed for production?
