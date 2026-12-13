@@ -15,21 +15,50 @@ My work spans internal AI applications and shared infrastructure. I focus on how
 
 ## Pick a trail
 
-### 🧪 Applied AI
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="#applied-ai"><img src="assets/ai-studio.webp" alt="" width="240"><br><strong>Visit the AI studio</strong></a>
+    </td>
+    <td align="center" width="33%">
+      <a href="#climate-and-research-data"><img src="assets/climate-trail.webp" alt="" width="240"><br><strong>Follow the climate trail</strong></a>
+    </td>
+    <td align="center" width="33%">
+      <a href="#analytics-engineering"><img src="assets/engineering-bridge.webp" alt="" width="240"><br><strong>Cross the engineering bridge</strong></a>
+    </td>
+  </tr>
+</table>
+
+### Applied AI
+
+<details>
+<summary>Compare legal documents and send an agent to do research</summary>
 
 - [**Legal document comparison**](https://github.com/megpatakota/ai_doc_comparison_legal) · How can AI help compare two similar legal documents?
 - [**Autonomous market research agent**](https://github.com/megpatakota/autonomous_research_agent) · What can an agent take on in a market research workflow?
 
-### 🌿 Climate and research data
+</details>
+
+### Climate and research data
+
+<details>
+<summary>Trace court cases, classify patents, and explore air quality</summary>
 
 - [**Climate litigation knowledge graph**](https://github.com/megpatakota/knowledge-graph-climate-cases) · What connections emerge when you map climate litigation as a graph?
 - [**Climate patent classification**](https://github.com/megpatakota/DeBERTa_text_classification_climate_patent) · How can a language model help classify climate-related patents?
 - [**Air quality data**](https://github.com/megpatakota/air_quality_api_data) · How can you collect air-quality measurements through an API?
 
-### 🛠️ Analytics engineering
+</details>
+
+### Analytics engineering
+
+<details>
+<summary>Follow data through a pipeline and investigate slow queries</summary>
 
 - [**Analytics pipeline**](https://github.com/megpatakota/analytics_pipeline_production_grade) · What goes into an analytics pipeline designed for production?
 - [**Slow query analysis**](https://github.com/megpatakota/slow_query_analysis) · Where do database queries spend their time?
+
+</details>
 
 ## Private projects
 
