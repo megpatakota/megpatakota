@@ -70,7 +70,6 @@ My work spans internal AI applications and shared infrastructure. I focus on how
 | `megpatakota.com` | Private |
 | `monthly-money` | Private |
 | `tremoli-assure` | Private |
-| `money_tracker` | Private |
 
 ## What I write about
 
