@@ -45,7 +45,8 @@ My work spans internal AI applications and shared infrastructure. I focus on how
 <summary>Trace court cases, classify patents, and explore air quality</summary>
 
 - [**Climate litigation knowledge graph**](https://github.com/megpatakota/knowledge-graph-climate-cases) · What connections emerge when you map climate litigation as a graph?
-- [**Climate patent classification**](https://github.com/megpatakota/DeBERTa_text_classification_climate_patent) · How can a language model help classify climate-related patents?
+- [**UCL dissertation on climate patents**](https://github.com/megpatakota/ucl-climate-patent-classification) · Identifying climate mitigation technologies from patent titles and abstracts using the Cooperative Patent Classification system.
+- [**Climate patent classification with DeBERTa**](https://github.com/megpatakota/DeBERTa_text_classification_climate_patent) · How can a language model help classify climate-related patents?
 - [**Air quality data**](https://github.com/megpatakota/air_quality_api_data) · How can you collect air-quality measurements through an API?
 
 </details>
